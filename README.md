@@ -20,6 +20,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/SHABEER-SHAIK/Leetcode-Submissions/tree/master/0042-trapping-rain-water) |
+| [0202-happy-number](https://github.com/SHABEER-SHAIK/Leetcode-Submissions/tree/master/0202-happy-number) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -33,4 +34,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/SHABEER-SHAIK/Leetcode-Submissions/tree/master/0042-trapping-rain-water) |
+## Hash Table
+|  |
+| ------- |
+| [0202-happy-number](https://github.com/SHABEER-SHAIK/Leetcode-Submissions/tree/master/0202-happy-number) |
+## Math
+|  |
+| ------- |
+| [0202-happy-number](https://github.com/SHABEER-SHAIK/Leetcode-Submissions/tree/master/0202-happy-number) |
+## Floyd's Cycle Finding Algorithm
+|  |
+| ------- |
+| [0202-happy-number](https://github.com/SHABEER-SHAIK/Leetcode-Submissions/tree/master/0202-happy-number) |
 <!---LeetCode Topics End-->
